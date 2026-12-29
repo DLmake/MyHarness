@@ -1,3 +1,6 @@
+# UX/UI branch
+
+
 ## MyHarness.slnx 
 = A solution is a file that lists projects that belong together, so you can open and build them all at once
 ## MyHarness.Core
@@ -30,6 +33,8 @@ sed -i '' 's|<TargetFramework>.*</TargetFramework>|<TargetFramework>net11.0</Tar
 dotnet sln add MyHarness.Core MyHarness.Cli MyHarness.App
 dotnet add MyHarness.Cli reference MyHarness.Core
 dotnet add MyHarness.App reference MyHarness.Core
+
+
 
 
 
