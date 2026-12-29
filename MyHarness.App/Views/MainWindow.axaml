@@ -14,9 +14,15 @@
              to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
         <vm:MainViewModel />
     </Design.DataContext>
-
-    <TextBox Text="{Binding Greeting}"
-             HorizontalAlignment="Center"
-             VerticalAlignment="Center" />
-
+    <Canvas>
+        <Border Canvas.Left="20" Canvas.Top="20" Width="50" Height="150" Background="Red" />
+        <Border Canvas.Left="240" Canvas.Top="20" Width="50" Height="150" Background="Blue" />
+        <Border Canvas.Left="340" Canvas.Top="20" Width="50" Height="150" Background="black" />
+        <Border Canvas.Left="440" Canvas.Top="20" Width="50" Height="150" Background="yellow" />
+        <Border Canvas.Left="540" Canvas.Top="20" Width="50" Height="150" Background="green" />
+        <Border Canvas.Left="640" Canvas.Top="20" Width="50" Height="150" Background="purple" />
+        <Border Canvas.Left="740" Canvas.Top="20" Width="50" Height="150" Background="orange" />
+        <Border Canvas.Left="840" Canvas.Top="20" Width="50" Height="150" Background="pink" />
+        <Border Canvas.Left="940" Canvas.Top="20" Width="50" Height="150" Background="brown" />
+    </Canvas>
 </Window>
