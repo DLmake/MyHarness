@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyHarness.App/MyHarness.App.csproj" />
+  <Project Path="MyHarness.Cli/MyHarness.Cli.csproj" />
+  <Project Path="MyHarness.Core/MyHarness.Core.csproj" />
+</Solution>
